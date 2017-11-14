@@ -1,4 +1,4 @@
-A Component is a reusable set of objects which comprise a single atomic piece of an RMVP screen.  Components are the building blocks of Screens.
+A Component is a reusable set of objects which comprise a single atomic piece of a Blueprint screen.  Components are the building blocks of Screens.
 
 Each Component has a corresponding ComponentModel, ComponentView and ComponentPresenter.  While a ScreenPresenter's job is  to present a screen by describing its Components, ComponentPresenters are meant to display the content of each ComponentView.  
 
