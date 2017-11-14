@@ -18,6 +18,6 @@ override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): RecyclerView.
         return componentView.onCreateViewHolder(parent)
     }
 ```
-Using this system, everything the adapter needs to create, bind and present Components is specified either in the Component itself, or in cooperation with the ComponentRegistry.  You will never need to write a RecyclerView adapter to use RMVP.
+Using this system, everything the adapter needs to create, bind and present Components is specified either in the Component itself, or in cooperation with the ComponentRegistry.  You will never need to write a RecyclerView adapter to use Blueprint.
 
 
