@@ -1,16 +1,16 @@
 # Contents
 ### [Home](https://github.comcast.com/Android/recyclerview-mvp/wiki)
 
-### [Screens](https://github.comcast.com/Android/recyclerview-mvp/wiki/Screens)
+### [Screens](https://github.com/Comcast/blueprint/wiki/Screens)
 
-### [Components](https://github.comcast.com/Android/recyclerview-mvp/wiki/Components)
+### [Components](https://github.com/Comcast/blueprint/wiki/Components)
 
-### [Building a ComponentView](https://github.comcast.com/Android/recyclerview-mvp/wiki/Building-a-ComponentView)
+### [Building a ComponentView](https://github.com/Comcast/blueprint/wiki/Building-a-ComponentView)
 
-### [Binding a ComponentView](https://github.comcast.com/Android/recyclerview-mvp/wiki/ComponentViewBinder)
+### [Binding a ComponentView](https://github.com/Comcast/blueprint/wiki/ComponentViewBinder)
 
-### [Registering Components](https://github.comcast.com/Android/recyclerview-mvp/wiki/Registering-Components)
+### [Registering Components](https://github.com/Comcast/blueprint/wiki/Registering-Components)
 
-### [ComponentAdapter](https://github.comcast.com/Android/recyclerview-mvp/wiki/Component-Adapter)
+### [ComponentAdapter](https://github.com/Comcast/blueprint/wiki/Component-Adapter)
 
-### [Testing](https://github.comcast.com/Android/recyclerview-mvp/wiki/Testing-RMVP-Apps)
+### [Testing](https://github.com/Comcast/blueprint/wiki/Testing-RMVP-Apps)
