@@ -22,14 +22,14 @@ public class DataItemView implements ComponentView<DataItemViewHolder> {
   @Override
   public DataItemViewHolder onCreateViewHolder(@NotNull ViewGroup parent) {
     android.view.View view = android.view.LayoutInflater.from(parent.getContext()).inflate(getViewType(), parent, false);
-    return new com.xfinity.rmvp_sample.mvp.view.DataItemViewHolder(view);
+    return new com.xfinity.blueprint_sample.mvp.view.DataItemViewHolder(view);
   }
 
   @Override
   public void onBindViewHolder(@NotNull ComponentPresenter componentPresenter,
       @NotNull RecyclerView.ViewHolder viewHolder, @NotNull int position) {
-    if (viewHolder instanceof com.xfinity.rmvp_sample.mvp.view.DataItemViewHolder) {
-       this.viewHolder = (com.xfinity.rmvp_sample.mvp.view.DataItemViewHolder) viewHolder;
+    if (viewHolder instanceof com.xfinity.blueprint_sample.mvp.view.DataItemViewHolder) {
+       this.viewHolder = (com.xfinity.blueprint_sample.mvp.view.DataItemViewHolder) viewHolder;
     } else {
        throw new IllegalArgumentException("You can only attach DataItemViewHolder to this view object");
     }
@@ -72,6 +72,6 @@ class DataItemViewHolder(itemView: View) : RecyclerView.ViewHolder(itemView) {
 }
 ```
 
-The DataItemViewBase class that we're extending in the above (Kotlin) class is one that's generated for you by the RMVP framework, based on the annotations.  Notice that, aside from the ViewHolder, the only function we still need to define for the DataItemView class is setData(), because it's the only one that's specific to its ViewHolder's contents. The elimination of all the ViewHolder boilerplate makes building a ComponentView incredibly fast and easy.
+The DataItemViewBase class that we're extending in the above (Kotlin) class is one that's generated for you by the Blueprint framework, based on the annotations.  Notice that, aside from the ViewHolder, the only function we still need to define for the DataItemView class is setData(), because it's the only one that's specific to its ViewHolder's contents. The elimination of all the ViewHolder boilerplate makes building a ComponentView incredibly fast and easy.
 
 Next we'll talk about the mechanism the generated ComponentView base classes provide for clients to specify additional binding actions, the ComponentViewBinder
