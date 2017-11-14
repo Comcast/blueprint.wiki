@@ -1,4 +1,4 @@
-A **Screen** is the most basic building block of an RMVP app.  A Screen is a scrollable list of components, and is composed of a Model class, a ScreenView, and a ScreenPresenter.  
+A **Screen** is the most basic building block of a Blueprint app.  A Screen is a scrollable list of components, and is composed of a Model class, a ScreenView, and a ScreenPresenter.  
 
 The basic function of a ScreenPresenter is to specify which Components make up the View.  It can builds lists of Components, or add them one at a time based on the information it gets from the Model data, and can change or rearrange Components at any time based on events like user interaction.
 
